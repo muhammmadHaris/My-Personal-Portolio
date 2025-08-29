@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Haris | Front-End Developer</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <a href="#home">Muhammad Haris</a>
+        </div>
+        <div class="nav-menu" id="nav-menu">
+          <ul class="nav-list">
+            <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+            <li class="nav-item">
+              <a href="#about" class="nav-link">About</a>
+            </li>
+            <li class="nav-item">
+              <a href="#skills" class="nav-link">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a href="#projects" class="nav-link">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a href="#contact" class="nav-link">Contact</a>
+            </li>
+          </ul>
+        </div>
+        <div class="nav-toggle" id="nav-toggle">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title">Muhammad Haris</h1>
+          <h2 class="hero-subtitle">Front-End Developer</h2>
+          <p class="hero-description">
+            I create beautiful, responsive websites that deliver exceptional
+            user experiences.
+          </p>
+          <a href="#contact" class="btn btn-primary">Get in Touch</a>
+        </div>
+        <div class="hero-image">
+          <img src="image/haris.jpeg" alt="John Doe" class="profile-img" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              Hello! I'm haris, a passionate front-end developer with over 1
+              years of experience building responsive and user-friendly
+              websites.
+            </p>
+            <p>
+              I specialize in HTML, CSS, JavaScript, and modern frameworks like
+              React. My goal is to create web experiences that are not only
+              visually appealing but also highly functional and accessible.
+            </p>
+            <p>
+              When I'm not coding, you can find me hiking, reading tech blogs,
+              or experimenting with new photography techniques.
+            </p>
+          </div>
+          <div class="about-image">
+            <img src="image/haris.jpeg" alt="About Me" class="about-img" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-container">
+          <div class="skill">
+            <div class="skill-info">
+              <span>HTML/CSS</span>
+              <span>95%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress html"></div>
+            </div>
+          </div>
+          <div class="skill">
+            <div class="skill-info">
+              <span>JavaScript</span>
+              <span>90%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress js"></div>
+            </div>
+          </div>
+          <div class="skill">
+            <div class="skill-info">
+              <span>React</span>
+              <span>85%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress react"></div>
+            </div>
+          </div>
+          <div class="skill">
+            <div class="skill-info">
+              <span>UI/UX Design</span>
+              <span>80%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress ui"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-info">
+              <span> Bootstrap</span>
+              <span>80%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress ui"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2 class="section-title">My Projects</h2>
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web Development</button>
+          <button class="filter-btn" data-filter="app">App Design</button>
+          <button class="filter-btn" data-filter="ui">UI/UX</button>
+        </div>
+        <div class="projects-container">
+          <div class="project-card" data-category="web">
+            <img
+              src="image/todo-app.webp"
+              alt="Project 1"
+              class="project-img"
+            />
+            <div class="project-content">
+              <h3 class="project-title">TO Dodo App</h3>
+              <p class="project-description">
+                A responsive task management app with add, edit, delete, and
+                filter functionality built with JavaScript and react
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://github.com/muhammmadHaris/Todo-project.git"
+                  class="project-link"
+                  ><i class="fab fa-github"></i> Code</a
+                >
+                <a href="#" class="project-link"
+                  ><i class="fas fa-external-link-alt"></i> Demo</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="project-card" data-category="app">
+            <img src="image/fitness.jpg" alt="Project 2" class="project-img" />
+            <div class="project-content">
+              <h3 class="project-title">Fitness App</h3>
+              <p class="project-description">
+                A mobile application for tracking workouts and nutrition with
+                personalized recommendations.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://github.com/muhammmadHaris/fitness-app.git"
+                  class="project-link"
+                  ><i class="fab fa-github"></i> Code</a
+                >
+                <a href="#" class="project-link"
+                  ><i class="fas fa-external-link-alt"></i> Demo</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="project-card" data-category="ui">
+            <img src="image/weather.jpg" alt="Project 3" class="project-img" />
+            <div class="project-content">
+              <h3 class="project-title">Weather App</h3>
+              <p class="project-description">
+                A simple Weather App that shows real-time temperature and
+                weather conditions. It fetches live data from OpenWeatherMap API
+                and displays it in a clean UI
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://github.com/muhammmadHaris/Weather-App.git"
+                  class="project-link"
+                  ><i class="fab fa-github"></i> Code</a
+                >
+                <a href="#" class="project-link"
+                  ><i class="fas fa-external-link-alt"></i> Demo</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+          <div class="contact-info">
+            <h3>Let's talk about your project</h3>
+            <p>
+              Feel free to reach out if you're looking for a developer, have a
+              question, or just want to connect.
+            </p>
+            <div class="contact-details">
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>haris2020khattak@gmail.com</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <span>03480942961</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Karak</span>
+              </div>
+            </div>
+            <div class="social-links">
+              <a href="https://github.com/muhammmadHaris" class="social-link"
+                ><i class="fab fa-github"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/muhammad-haris-779490309?"
+                class="social-link"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+              <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-link"
+                ><i class="fab fa-instagram"></i
+              ></a>
+            </div>
+          </div>
+          <form class="contact-form">
+            <div class="form-group">
+              <input type="text" placeholder="Your Name" required />
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Your Email" required />
+            </div>
+            <div class="form-group">
+              <textarea placeholder="Your Message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <p class="copyright">
+            &copy; 2025 Muhammad haris. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top" id="back-to-top">
+      <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
